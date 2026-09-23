@@ -13,6 +13,10 @@ https://docs.docker.com/registry/
 docker run -d -p 5000:5000 --restart=always --name registry registry:2
 ```
 
+```
+docker run -d -p 5000:5000 --restart always --name registry registry:3
+```
+
 Lệnh này sẽ tạo một container Docker Registry phiên bản 2 (registry:2) trên cổng 5000 trên máy chủ của bạn.
 
 3. Để kiểm tra xem container Registry đã chạy thành công hay chưa, bạn có thể sử dụng lệnh sau:
